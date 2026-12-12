@@ -1,0 +1,3 @@
+As a customer
+I want to buy two different products in one order
+So that I only go through checkout once
